@@ -1,0 +1,11 @@
+{
+  "name": "@openalley/config",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./tailwind": "./tailwind.base.ts",
+    "./postcss": "./postcss.js",
+    "./tsconfig-next": "./tsconfig.next.json"
+  }
+}

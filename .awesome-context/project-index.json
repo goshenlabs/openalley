@@ -1,0 +1,704 @@
+{
+  "generatedAt": "2026-04-27T13:50:43.015Z",
+  "rootDir": "D:\\Github\\openalley",
+  "totalFiles": 136,
+  "totalDirectories": 80,
+  "byExtension": {
+    "[no-ext]": 2,
+    ".md": 6,
+    ".example": 5,
+    ".json": 21,
+    ".css": 3,
+    ".tsx": 26,
+    ".ts": 61,
+    ".js": 4,
+    ".tsbuildinfo": 3,
+    ".sql": 1,
+    ".cjs": 1,
+    ".sol": 1,
+    ".yaml": 2
+  },
+  "files": [
+    {
+      "path": ".clinerules",
+      "bytes": 320,
+      "mtimeMs": 1777247667877.2034
+    },
+    {
+      "path": ".continue/context.md",
+      "bytes": 399,
+      "mtimeMs": 1777247667877.2034
+    },
+    {
+      "path": ".env.example",
+      "bytes": 428,
+      "mtimeMs": 1777283204814.011
+    },
+    {
+      "path": ".github/copilot-instructions.md",
+      "bytes": 425,
+      "mtimeMs": 1777247667877.2034
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 141,
+      "mtimeMs": 1777288761197.6946
+    },
+    {
+      "path": ".vscode/tasks.json",
+      "bytes": 404,
+      "mtimeMs": 1777288761197.6946
+    },
+    {
+      "path": "AGENTS.md",
+      "bytes": 416,
+      "mtimeMs": 1777247667877.2034
+    },
+    {
+      "path": "apps/agents-web/.env.example",
+      "bytes": 52,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/agents-web/app/globals.css",
+      "bytes": 253,
+      "mtimeMs": 1777288761197.6946
+    },
+    {
+      "path": "apps/agents-web/app/layout.tsx",
+      "bytes": 371,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/agents-web/app/page.tsx",
+      "bytes": 791,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/agents-web/next-env.d.ts",
+      "bytes": 253,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/agents-web/next.config.ts",
+      "bytes": 206,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/agents-web/package.json",
+      "bytes": 401,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/agents-web/postcss.config.js",
+      "bytes": 54,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/agents-web/tailwind.config.ts",
+      "bytes": 252,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/agents-web/tsconfig.json",
+      "bytes": 160,
+      "mtimeMs": 1777297443044.987
+    },
+    {
+      "path": "apps/agents-web/tsconfig.tsbuildinfo",
+      "bytes": 137204,
+      "mtimeMs": 1777293426216.6465
+    },
+    {
+      "path": "apps/openalley-web/.env.example",
+      "bytes": 45,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/openalley-web/app/globals.css",
+      "bytes": 568,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/openalley-web/app/layout.tsx",
+      "bytes": 372,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/openalley-web/app/page.tsx",
+      "bytes": 2987,
+      "mtimeMs": 1777297443044.987
+    },
+    {
+      "path": "apps/openalley-web/next-env.d.ts",
+      "bytes": 253,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/openalley-web/next.config.ts",
+      "bytes": 206,
+      "mtimeMs": 1777288761190.378
+    },
+    {
+      "path": "apps/openalley-web/package.json",
+      "bytes": 404,
+      "mtimeMs": 1777288760920.6775
+    },
+    {
+      "path": "apps/openalley-web/postcss.config.js",
+      "bytes": 54,
+      "mtimeMs": 1777288761190.378
+    },
+    {
+      "path": "apps/openalley-web/tailwind.config.ts",
+      "bytes": 252,
+      "mtimeMs": 1777288761190.378
+    },
+    {
+      "path": "apps/openalley-web/tsconfig.json",
+      "bytes": 160,
+      "mtimeMs": 1777297443038.9873
+    },
+    {
+      "path": "apps/openalley-web/tsconfig.tsbuildinfo",
+      "bytes": 137204,
+      "mtimeMs": 1777293173523.4082
+    },
+    {
+      "path": "apps/skills-marketplace/.env.example",
+      "bytes": 762,
+      "mtimeMs": 1777297443481.1409
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/auth/wallet/challenge/route.ts",
+      "bytes": 813,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/auth/wallet/session/route.ts",
+      "bytes": 365,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/auth/wallet/verify/route.ts",
+      "bytes": 1489,
+      "mtimeMs": 1777297443563.4087
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/cron/automations/route.ts",
+      "bytes": 806,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/integrations/gmail/callback/route.ts",
+      "bytes": 1987,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/integrations/gmail/connect/route.ts",
+      "bytes": 847,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/integrations/gmail/disconnect/route.ts",
+      "bytes": 859,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/integrations/gmail/status/route.ts",
+      "bytes": 1078,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/ipfs/route.ts",
+      "bytes": 4376,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/skills/[slug]/license/route.ts",
+      "bytes": 1887,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/skills/gmail-manager/automations/[automationId]/route.ts",
+      "bytes": 1795,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/skills/gmail-manager/automations/[automationId]/run/route.ts",
+      "bytes": 909,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/skills/gmail-manager/automations/route.ts",
+      "bytes": 2438,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/skills/gmail-manager/chat/route.ts",
+      "bytes": 1048,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/skills/gmail-manager/confirmations/[confirmationId]/route.ts",
+      "bytes": 1173,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/skills/gmail-manager/history/route.ts",
+      "bytes": 900,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/api/skills/gmail-manager/workspace/route.ts",
+      "bytes": 2004,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/dashboard/page.tsx",
+      "bytes": 2481,
+      "mtimeMs": 1777287280357.1868
+    },
+    {
+      "path": "apps/skills-marketplace/app/developer/page.tsx",
+      "bytes": 2655,
+      "mtimeMs": 1777287280357.1868
+    },
+    {
+      "path": "apps/skills-marketplace/app/globals.css",
+      "bytes": 801,
+      "mtimeMs": 1777283306137.8037
+    },
+    {
+      "path": "apps/skills-marketplace/app/layout.tsx",
+      "bytes": 505,
+      "mtimeMs": 1777287280359.0776
+    },
+    {
+      "path": "apps/skills-marketplace/app/marketplace/page.tsx",
+      "bytes": 253,
+      "mtimeMs": 1777287280357.1868
+    },
+    {
+      "path": "apps/skills-marketplace/app/page.tsx",
+      "bytes": 4989,
+      "mtimeMs": 1777287280360.0864
+    },
+    {
+      "path": "apps/skills-marketplace/app/publish/page.tsx",
+      "bytes": 718,
+      "mtimeMs": 1777287280358.5708
+    },
+    {
+      "path": "apps/skills-marketplace/app/skill/[slug]/page.tsx",
+      "bytes": 7375,
+      "mtimeMs": 1777287280359.0776
+    },
+    {
+      "path": "apps/skills-marketplace/app/workspace/[slug]/page.tsx",
+      "bytes": 566,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/app/workspace/[slug]/workspace-client.tsx",
+      "bytes": 16280,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/db/migrations/001_live_alpha.sql",
+      "bytes": 5358,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/lib/automation-scheduler.ts",
+      "bytes": 508,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/lib/automation-service.ts",
+      "bytes": 4326,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/lib/crypto.ts",
+      "bytes": 1232,
+      "mtimeMs": 1777297443044.987
+    },
+    {
+      "path": "apps/skills-marketplace/lib/db.ts",
+      "bytes": 1325,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/lib/env.ts",
+      "bytes": 1526,
+      "mtimeMs": 1777297443044.987
+    },
+    {
+      "path": "apps/skills-marketplace/lib/gmail-client.ts",
+      "bytes": 6923,
+      "mtimeMs": 1777297443047.9868
+    },
+    {
+      "path": "apps/skills-marketplace/lib/gmail-runtime.ts",
+      "bytes": 9073,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/lib/license-utils.ts",
+      "bytes": 217,
+      "mtimeMs": 1777297443481.1409
+    },
+    {
+      "path": "apps/skills-marketplace/lib/license.ts",
+      "bytes": 775,
+      "mtimeMs": 1777297443047.9868
+    },
+    {
+      "path": "apps/skills-marketplace/lib/oauth-google.ts",
+      "bytes": 3544,
+      "mtimeMs": 1777297443047.9868
+    },
+    {
+      "path": "apps/skills-marketplace/lib/permission-mapping.ts",
+      "bytes": 904,
+      "mtimeMs": 1777297443481.1409
+    },
+    {
+      "path": "apps/skills-marketplace/lib/repositories.ts",
+      "bytes": 9413,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/lib/session.ts",
+      "bytes": 2082,
+      "mtimeMs": 1777297443044.987
+    },
+    {
+      "path": "apps/skills-marketplace/lib/skills.ts",
+      "bytes": 476,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/lib/wallet-auth.ts",
+      "bytes": 1110,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/lib/workspace-service.ts",
+      "bytes": 4472,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/next-env.d.ts",
+      "bytes": 247,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/skills-marketplace/next.config.ts",
+      "bytes": 272,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/skills-marketplace/package.json",
+      "bytes": 884,
+      "mtimeMs": 1777297443044.987
+    },
+    {
+      "path": "apps/skills-marketplace/postcss.config.js",
+      "bytes": 53,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/skills-marketplace/scripts/migrate.ts",
+      "bytes": 1230,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "apps/skills-marketplace/tailwind.config.ts",
+      "bytes": 429,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/skills-marketplace/tests/helpers/automation-scheduler.test.ts",
+      "bytes": 953,
+      "mtimeMs": 1777297443481.1409
+    },
+    {
+      "path": "apps/skills-marketplace/tests/helpers/gmail-runtime.test.ts",
+      "bytes": 856,
+      "mtimeMs": 1777297443481.1409
+    },
+    {
+      "path": "apps/skills-marketplace/tests/helpers/license-utils.test.ts",
+      "bytes": 560,
+      "mtimeMs": 1777297443481.1409
+    },
+    {
+      "path": "apps/skills-marketplace/tests/helpers/permission-mapping.test.ts",
+      "bytes": 544,
+      "mtimeMs": 1777297443481.1409
+    },
+    {
+      "path": "apps/skills-marketplace/tsconfig.json",
+      "bytes": 273,
+      "mtimeMs": 1777297443044.987
+    },
+    {
+      "path": "apps/skills-marketplace/tsconfig.tsbuildinfo",
+      "bytes": 483611,
+      "mtimeMs": 1777293416644.8098
+    },
+    {
+      "path": "apps/skills-marketplace/types/ethereum.d.ts",
+      "bytes": 470,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "apps/skills-marketplace/vercel.json",
+      "bytes": 168,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "CLAUDE.md",
+      "bytes": 425,
+      "mtimeMs": 1777247667877.2034
+    },
+    {
+      "path": "DEPLOY_FROM_GITHUB.md",
+      "bytes": 5384,
+      "mtimeMs": 1777297443481.1409
+    },
+    {
+      "path": "package.json",
+      "bytes": 1467,
+      "mtimeMs": 1777297444668.3408
+    },
+    {
+      "path": "packages/config/package.json",
+      "bytes": 245,
+      "mtimeMs": 1777288760920.6775
+    },
+    {
+      "path": "packages/config/postcss.cjs",
+      "bytes": 87,
+      "mtimeMs": 1777288761190.378
+    },
+    {
+      "path": "packages/config/postcss.js",
+      "bytes": 111,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "packages/config/tailwind.base.ts",
+      "bytes": 535,
+      "mtimeMs": 1777288760920.6775
+    },
+    {
+      "path": "packages/config/tsconfig.next.json",
+      "bytes": 506,
+      "mtimeMs": 1777297443019.9788
+    },
+    {
+      "path": "packages/contracts/.env.example",
+      "bytes": 162,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "packages/contracts/artifacts/artifacts.d.ts",
+      "bytes": 0,
+      "mtimeMs": 1777293511782.5142
+    },
+    {
+      "path": "packages/contracts/artifacts/build-info/solc-0_8_28-f3601be013e03ad60b804ed58bbf467e1a4b7c1e.json",
+      "bytes": 7390,
+      "mtimeMs": 1777288147858.885
+    },
+    {
+      "path": "packages/contracts/artifacts/build-info/solc-0_8_28-f3601be013e03ad60b804ed58bbf467e1a4b7c1e.output.json",
+      "bytes": 243769,
+      "mtimeMs": 1777288147861.6655
+    },
+    {
+      "path": "packages/contracts/artifacts/contracts/AgentSkillMarketplace.sol/AgentSkillMarketplace.json",
+      "bytes": 34735,
+      "mtimeMs": 1777288147842.3662
+    },
+    {
+      "path": "packages/contracts/artifacts/contracts/AgentSkillMarketplace.sol/artifacts.d.ts",
+      "bytes": 30304,
+      "mtimeMs": 1777288147843.3655
+    },
+    {
+      "path": "packages/contracts/cache/compile-cache.json",
+      "bytes": 1619,
+      "mtimeMs": 1777293511775.998
+    },
+    {
+      "path": "packages/contracts/contracts/AgentSkillMarketplace.sol",
+      "bytes": 5991,
+      "mtimeMs": 1777283204819.474
+    },
+    {
+      "path": "packages/contracts/hardhat.config.ts",
+      "bytes": 1006,
+      "mtimeMs": 1777297443481.1409
+    },
+    {
+      "path": "packages/contracts/ignition/modules/AgentSkillMarketplace.ts",
+      "bytes": 297,
+      "mtimeMs": 1777287280363.0862
+    },
+    {
+      "path": "packages/contracts/package.json",
+      "bytes": 539,
+      "mtimeMs": 1777297443019.9788
+    },
+    {
+      "path": "packages/contracts/scripts/deploy-marketplace.ts",
+      "bytes": 385,
+      "mtimeMs": 1777287280364.0864
+    },
+    {
+      "path": "packages/contracts/test/AgentSkillMarketplace.ts",
+      "bytes": 4127,
+      "mtimeMs": 1777297443481.1409
+    },
+    {
+      "path": "packages/contracts/tsconfig.json",
+      "bytes": 319,
+      "mtimeMs": 1777288760920.6775
+    },
+    {
+      "path": "packages/data/package.json",
+      "bytes": 222,
+      "mtimeMs": 1777288760920.6775
+    },
+    {
+      "path": "packages/data/src/skills.ts",
+      "bytes": 11302,
+      "mtimeMs": 1777297443044.987
+    },
+    {
+      "path": "packages/types/package.json",
+      "bytes": 167,
+      "mtimeMs": 1777288760920.6775
+    },
+    {
+      "path": "packages/types/src/marketplace.ts",
+      "bytes": 4400,
+      "mtimeMs": 1777297443044.987
+    },
+    {
+      "path": "packages/ui/package.json",
+      "bytes": 393,
+      "mtimeMs": 1777288760920.6775
+    },
+    {
+      "path": "packages/ui/src/components/dashboard/dashboard-skill-row.tsx",
+      "bytes": 2204,
+      "mtimeMs": 1777287280366.23
+    },
+    {
+      "path": "packages/ui/src/components/logo-mark.tsx",
+      "bytes": 627,
+      "mtimeMs": 1777287280371.6948
+    },
+    {
+      "path": "packages/ui/src/components/marketplace/buy-license-panel.tsx",
+      "bytes": 4088,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "packages/ui/src/components/marketplace/demo-skill-tile.tsx",
+      "bytes": 2203,
+      "mtimeMs": 1777287280367.697
+    },
+    {
+      "path": "packages/ui/src/components/marketplace/landing-marketplace-demo.tsx",
+      "bytes": 2616,
+      "mtimeMs": 1777287280367.697
+    },
+    {
+      "path": "packages/ui/src/components/marketplace/marketplace-grid.tsx",
+      "bytes": 3955,
+      "mtimeMs": 1777287280368.694
+    },
+    {
+      "path": "packages/ui/src/components/marketplace/permission-drawer.tsx",
+      "bytes": 3150,
+      "mtimeMs": 1777287280368.694
+    },
+    {
+      "path": "packages/ui/src/components/marketplace/skill-badges.tsx",
+      "bytes": 1913,
+      "mtimeMs": 1777297443044.987
+    },
+    {
+      "path": "packages/ui/src/components/marketplace/skill-card.tsx",
+      "bytes": 2498,
+      "mtimeMs": 1777287280369.6948
+    },
+    {
+      "path": "packages/ui/src/components/marketplace/skill-icon.tsx",
+      "bytes": 966,
+      "mtimeMs": 1777287280369.6948
+    },
+    {
+      "path": "packages/ui/src/components/publish/publish-skill-form.tsx",
+      "bytes": 13791,
+      "mtimeMs": 1777297443480.1406
+    },
+    {
+      "path": "packages/ui/src/components/site-header.tsx",
+      "bytes": 1130,
+      "mtimeMs": 1777287280371.6948
+    },
+    {
+      "path": "packages/ui/src/components/web3/wallet-button.tsx",
+      "bytes": 3248,
+      "mtimeMs": 1777287280370.697
+    },
+    {
+      "path": "packages/web3/package.json",
+      "bytes": 390,
+      "mtimeMs": 1777288760920.6775
+    },
+    {
+      "path": "packages/web3/src/chains.ts",
+      "bytes": 666,
+      "mtimeMs": 1777287280371.6948
+    },
+    {
+      "path": "packages/web3/src/marketplace-contract.ts",
+      "bytes": 1885,
+      "mtimeMs": 1777297443563.4087
+    },
+    {
+      "path": "packages/web3/src/utils.ts",
+      "bytes": 1332,
+      "mtimeMs": 1777287280372.6978
+    },
+    {
+      "path": "packages/web3/src/web3-client.ts",
+      "bytes": 3483,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "pnpm-lock.yaml",
+      "bytes": 104142,
+      "mtimeMs": 1777296906452.548
+    },
+    {
+      "path": "pnpm-workspace.yaml",
+      "bytes": 39,
+      "mtimeMs": 1777288761191.6938
+    },
+    {
+      "path": "README.md",
+      "bytes": 7607,
+      "mtimeMs": 1777297443044.987
+    }
+  ],
+  "truncated": false
+}

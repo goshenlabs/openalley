@@ -1,0 +1,458 @@
+{
+  "generatedAt": "2026-04-27T13:50:43.064Z",
+  "totalFiles": 92,
+  "nodes": {
+    "apps/agents-web/app/layout.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/agents-web/app/page.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/agents-web/next-env.d.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/agents-web/next.config.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/agents-web/postcss.config.js": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/agents-web/tailwind.config.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/openalley-web/app/layout.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/openalley-web/app/page.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/openalley-web/next-env.d.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/openalley-web/next.config.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/openalley-web/postcss.config.js": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/openalley-web/tailwind.config.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/auth/wallet/challenge/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/auth/wallet/session/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/auth/wallet/verify/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/cron/automations/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/integrations/gmail/callback/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/integrations/gmail/connect/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/integrations/gmail/disconnect/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/integrations/gmail/status/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/ipfs/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/skills/[slug]/license/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/skills/gmail-manager/automations/[automationId]/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/skills/gmail-manager/automations/[automationId]/run/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/skills/gmail-manager/automations/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/skills/gmail-manager/chat/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/skills/gmail-manager/confirmations/[confirmationId]/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/skills/gmail-manager/history/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/api/skills/gmail-manager/workspace/route.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/dashboard/page.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/developer/page.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/layout.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/marketplace/page.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/page.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/publish/page.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/skill/[slug]/page.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/workspace/[slug]/page.tsx": {
+      "imports": [
+        "apps/skills-marketplace/app/workspace/[slug]/workspace-client.tsx"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/app/workspace/[slug]/workspace-client.tsx": {
+      "imports": [],
+      "dependents": [
+        "apps/skills-marketplace/app/workspace/[slug]/page.tsx"
+      ]
+    },
+    "apps/skills-marketplace/lib/automation-scheduler.ts": {
+      "imports": [],
+      "dependents": [
+        "apps/skills-marketplace/lib/automation-service.ts",
+        "apps/skills-marketplace/tests/helpers/automation-scheduler.test.ts"
+      ]
+    },
+    "apps/skills-marketplace/lib/automation-service.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/automation-scheduler.ts",
+        "apps/skills-marketplace/lib/db.ts",
+        "apps/skills-marketplace/lib/workspace-service.ts"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/lib/crypto.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/env.ts"
+      ],
+      "dependents": [
+        "apps/skills-marketplace/lib/gmail-client.ts"
+      ]
+    },
+    "apps/skills-marketplace/lib/db.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/env.ts"
+      ],
+      "dependents": [
+        "apps/skills-marketplace/lib/automation-service.ts",
+        "apps/skills-marketplace/lib/gmail-client.ts",
+        "apps/skills-marketplace/lib/repositories.ts",
+        "apps/skills-marketplace/lib/wallet-auth.ts",
+        "apps/skills-marketplace/scripts/migrate.ts"
+      ]
+    },
+    "apps/skills-marketplace/lib/env.ts": {
+      "imports": [],
+      "dependents": [
+        "apps/skills-marketplace/lib/crypto.ts",
+        "apps/skills-marketplace/lib/db.ts",
+        "apps/skills-marketplace/lib/gmail-client.ts",
+        "apps/skills-marketplace/lib/license.ts",
+        "apps/skills-marketplace/lib/oauth-google.ts",
+        "apps/skills-marketplace/lib/session.ts",
+        "apps/skills-marketplace/lib/skills.ts"
+      ]
+    },
+    "apps/skills-marketplace/lib/gmail-client.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/crypto.ts",
+        "apps/skills-marketplace/lib/db.ts",
+        "apps/skills-marketplace/lib/env.ts"
+      ],
+      "dependents": [
+        "apps/skills-marketplace/lib/workspace-service.ts"
+      ]
+    },
+    "apps/skills-marketplace/lib/gmail-runtime.ts": {
+      "imports": [],
+      "dependents": [
+        "apps/skills-marketplace/lib/workspace-service.ts",
+        "apps/skills-marketplace/tests/helpers/gmail-runtime.test.ts"
+      ]
+    },
+    "apps/skills-marketplace/lib/license-utils.ts": {
+      "imports": [],
+      "dependents": [
+        "apps/skills-marketplace/tests/helpers/license-utils.test.ts"
+      ]
+    },
+    "apps/skills-marketplace/lib/license.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/env.ts"
+      ],
+      "dependents": [
+        "apps/skills-marketplace/lib/workspace-service.ts"
+      ]
+    },
+    "apps/skills-marketplace/lib/oauth-google.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/env.ts"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/lib/permission-mapping.ts": {
+      "imports": [],
+      "dependents": [
+        "apps/skills-marketplace/tests/helpers/permission-mapping.test.ts"
+      ]
+    },
+    "apps/skills-marketplace/lib/repositories.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/db.ts"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/lib/session.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/env.ts"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/lib/skills.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/env.ts"
+      ],
+      "dependents": [
+        "apps/skills-marketplace/lib/workspace-service.ts"
+      ]
+    },
+    "apps/skills-marketplace/lib/wallet-auth.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/db.ts"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/lib/workspace-service.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/gmail-client.ts",
+        "apps/skills-marketplace/lib/gmail-runtime.ts",
+        "apps/skills-marketplace/lib/license.ts",
+        "apps/skills-marketplace/lib/skills.ts"
+      ],
+      "dependents": [
+        "apps/skills-marketplace/lib/automation-service.ts"
+      ]
+    },
+    "apps/skills-marketplace/next-env.d.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/next.config.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/postcss.config.js": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/scripts/migrate.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/db.ts"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/tailwind.config.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "apps/skills-marketplace/tests/helpers/automation-scheduler.test.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/automation-scheduler.ts"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/tests/helpers/gmail-runtime.test.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/gmail-runtime.ts"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/tests/helpers/license-utils.test.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/license-utils.ts"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/tests/helpers/permission-mapping.test.ts": {
+      "imports": [
+        "apps/skills-marketplace/lib/permission-mapping.ts"
+      ],
+      "dependents": []
+    },
+    "apps/skills-marketplace/types/ethereum.d.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/config/postcss.cjs": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/config/postcss.js": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/config/tailwind.base.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/contracts/artifacts/artifacts.d.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/contracts/artifacts/contracts/AgentSkillMarketplace.sol/artifacts.d.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/contracts/hardhat.config.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/contracts/ignition/modules/AgentSkillMarketplace.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/contracts/scripts/deploy-marketplace.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/contracts/test/AgentSkillMarketplace.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/data/src/skills.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/types/src/marketplace.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/dashboard/dashboard-skill-row.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/logo-mark.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/marketplace/buy-license-panel.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/marketplace/demo-skill-tile.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/marketplace/landing-marketplace-demo.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/marketplace/marketplace-grid.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/marketplace/permission-drawer.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/marketplace/skill-badges.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/marketplace/skill-card.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/marketplace/skill-icon.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/publish/publish-skill-form.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/site-header.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/ui/src/components/web3/wallet-button.tsx": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/web3/src/chains.ts": {
+      "imports": [],
+      "dependents": [
+        "packages/web3/src/web3-client.ts"
+      ]
+    },
+    "packages/web3/src/marketplace-contract.ts": {
+      "imports": [],
+      "dependents": [
+        "packages/web3/src/web3-client.ts"
+      ]
+    },
+    "packages/web3/src/utils.ts": {
+      "imports": [],
+      "dependents": []
+    },
+    "packages/web3/src/web3-client.ts": {
+      "imports": [
+        "packages/web3/src/chains.ts",
+        "packages/web3/src/marketplace-contract.ts"
+      ],
+      "dependents": []
+    }
+  }
+}

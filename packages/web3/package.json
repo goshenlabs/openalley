@@ -1,0 +1,16 @@
+{
+  "name": "@openalley/web3",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./chains": "./src/chains.ts",
+    "./marketplace-contract": "./src/marketplace-contract.ts",
+    "./utils": "./src/utils.ts",
+    "./web3-client": "./src/web3-client.ts"
+  },
+  "dependencies": {
+    "@openalley/types": "workspace:*",
+    "viem": "^2.48.4"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "openalley",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "packageManager": "pnpm@10.33.0",
+  "scripts": {
+    "dev:openalley": "pnpm --filter @openalley/openalley-web dev",
+    "dev:skills": "pnpm --filter @openalley/skills-marketplace dev",
+    "dev:agents": "pnpm --filter @openalley/agents-web dev",
+    "build": "pnpm --filter @openalley/openalley-web build && pnpm --filter @openalley/skills-marketplace build && pnpm --filter @openalley/agents-web build",
+    "typecheck": "pnpm --filter @openalley/openalley-web typecheck && pnpm --filter @openalley/skills-marketplace typecheck && pnpm --filter @openalley/agents-web typecheck",
+    "test:helpers": "pnpm --filter @openalley/skills-marketplace test:helpers",
+    "contracts:build": "pnpm --filter @openalley/contracts build",
+    "contracts:test": "pnpm --filter @openalley/contracts test",
+    "contracts:deploy:base-sepolia": "pnpm --filter @openalley/contracts deploy:base-sepolia"
+  },
+  "pnpm": {
+    "overrides": {
+      "postcss": "^8.5.12"
+    }
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox-viem": "^5.0.4",
+    "@types/node": "^22.10.2",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "autoprefixer": "^10.4.20",
+    "hardhat": "^3.4.1",
+    "next": "^16.2.4",
+    "postcss": "^8.4.49",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.7.2",
+    "viem": "^2.48.4"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "@openalley/data",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./skills": "./src/skills.ts"
+  },
+  "dependencies": {
+    "@openalley/types": "workspace:*"
+  }
+}

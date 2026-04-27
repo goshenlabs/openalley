@@ -1,0 +1,33 @@
+{
+  "name": "@openalley/skills-marketplace",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -p 8356",
+    "build": "next build",
+    "start": "next start -p 8356",
+    "typecheck": "tsc --noEmit",
+    "db:migrate": "tsx scripts/migrate.ts",
+    "test:helpers": "tsx --test tests/helpers/**/*.test.ts"
+  },
+  "dependencies": {
+    "@openalley/config": "workspace:*",
+    "@openalley/data": "workspace:*",
+    "@openalley/types": "workspace:*",
+    "@openalley/ui": "workspace:*",
+    "@openalley/web3": "workspace:*",
+    "cron-parser": "^5.4.0",
+    "lucide-react": "^0.468.0",
+    "next": "^16.2.4",
+    "pg": "^8.16.3",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "viem": "^2.48.4",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.15.5",
+    "tsx": "^4.20.6"
+  }
+}

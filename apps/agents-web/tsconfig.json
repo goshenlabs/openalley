@@ -1,0 +1,4 @@
+{
+  "extends": "@openalley/config/tsconfig-next",
+  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts", ".next/dev/types/**/*.ts"]
+}
